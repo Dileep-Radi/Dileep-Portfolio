@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dileep | Python Full Stack & Android Developer</title>
+  <meta name="description" content="Portfolio of Dileep, a Python full stack and Android developer building with FastAPI, MongoDB and Kotlin." />
+  <meta name="author" content="Dileep" />
+  <meta name="theme-color" content="#080c1c" />
+
+  <!-- Open Graph (link previews on LinkedIn, WhatsApp, etc.) -->
+  <meta property="og:title" content="Dileep | Python Full Stack & Android Developer" />
+  <meta property="og:description" content="Projects, skills and contact details for Dileep." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/195272518?v=4" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/195272518?v=4" />
+
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "light") document.documentElement.classList.add("light");
+    } catch (e) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Animated background: shooting stars (dark theme) / ocean waves (light theme) -->
+  <canvas id="bg-animation" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a href="#hero" class="logo">Dileep<span>.</span></a>
+
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="icon-btn theme-btn" id="theme-toggle" aria-label="Switch to light theme">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1><span class="highlight">Dileep</span></h1>
+        <p class="subtitle">Python Full Stack Developer &amp; Android Developer</p>
+        <p class="lead">
+          I build web applications with FastAPI and MongoDB, and Android apps with Kotlin.
+        </p>
+        <div class="hero-buttons">
+          <a href="media/DILEEP%20RESUME.pdf" class="btn" target="_blank" rel="noopener">
+            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> View Resume
+          </a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+        <ul class="social">
+          <li><a class="icon-link" href="https://www.linkedin.com/in/radi-dileep" target="_blank" rel="noopener" aria-label="LinkedIn" data-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+          <li><a class="icon-link" href="mailto:radidileep3@gmail.com" aria-label="Email" data-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+          <li><a class="icon-link" href="https://wa.me/918074356692" target="_blank" rel="noopener" aria-label="WhatsApp" data-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></li>
+          <li><a class="icon-link" href="https://github.com/Dileep-Radi" target="_blank" rel="noopener" aria-label="GitHub" data-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+        </ul>
+        <p class="verse">"I can do all things through Christ who strengthens me." – Philippians 4:13</p>
+      </div>
+      <div class="hero-image">
+        <img src="https://avatars.githubusercontent.com/u/195272518?v=4" alt="Portrait of Dileep" width="240" height="240" />
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-body">
+        <p>
+          I'm a Python full stack developer and Android developer who enjoys turning ideas into
+          practical, user-friendly applications. My work spans backend APIs with
+          <strong>FastAPI</strong> and <strong>MongoDB</strong>, responsive front ends with
+          HTML, CSS and JavaScript, and native Android apps in <strong>Kotlin</strong>.
+        </p>
+        <p>
+          I've built projects such as <strong>Vision Guard</strong>, an Android app that encourages
+          a safe screen-viewing distance; <strong>Speech Translator</strong>, a FastAPI app for
+          voice translation; and <strong>Serenity Word</strong>, a daily Bible-verse app. I care about
+          clean code, solving problems carefully, and working well in a team, and I'm looking for
+          a software development role where I can keep growing.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="card">
+          <h3><i class="fa-brands fa-python" aria-hidden="true"></i> Backend</h3>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>REST APIs</li><li>OOP</li></ul>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Frontend</h3>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Databases</h3>
+          <ul class="tags"><li>MongoDB</li><li>MySQL</li></ul>
+        </div>
+        <div class="card">
+          <h3><i class="fa-brands fa-android" aria-hidden="true"></i> Android</h3>
+          <ul class="tags"><li>Kotlin</li><li>XML Layouts</li><li>Gradle</li></ul>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Tools</h3>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li></ul>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Strengths</h3>
+          <ul class="tags"><li>Problem Solving</li><li>UI Design</li><li>Teamwork</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+        <article class="card project-card">
+          <div class="project-head">
+            <i class="fa-solid fa-eye project-icon" aria-hidden="true"></i>
+            <h3>Vision Guard</h3>
+          </div>
+          <p>Android app that detects how close the user is to the screen and prompts them to keep a safe viewing distance.</p>
+          <ul class="tags"><li>Android</li><li>Kotlin</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/Dileep-Radi/VisionGuard" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> Source
+            </a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-head">
+            <i class="fa-solid fa-language project-icon" aria-hidden="true"></i>
+            <h3>Speech Translator</h3>
+          </div>
+          <p>FastAPI-based web app that converts spoken input and translates it into multiple languages.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li></ul>
+          <!-- TODO: add the GitHub link for this project, then uncomment
+          <div class="project-links">
+            <a href="https://github.com/Dileep-Radi/REPO-NAME" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+          </div>
+          -->
+        </article>
+
+        <article class="card project-card">
+          <div class="project-head">
+            <i class="fa-solid fa-book-bible project-icon" aria-hidden="true"></i>
+            <h3>Serenity Word</h3>
+          </div>
+          <p>A spiritual reflection app that delivers a daily Bible verse for quiet reading and reflection.</p>
+          <div class="project-links">
+            <a href="https://github.com/Dileep-Radi/Serenity-word" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> Source
+            </a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-head">
+            <i class="fa-solid fa-hand-scissors project-icon" aria-hidden="true"></i>
+            <h3>Rock-Paper-Scissors</h3>
+          </div>
+          <p>A browser game played against the computer, built with plain HTML, CSS and JavaScript.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project-links">
+            <a href="https://dileep-radi.github.io/R-P-S-Game/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+            </a>
+            <a href="https://github.com/Dileep-Radi/R-P-S-Game" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> Source
+            </a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-head">
+            <i class="fa-solid fa-user-tie project-icon" aria-hidden="true"></i>
+            <h3>Personal Portfolio</h3>
+          </div>
+          <p>This site: a responsive portfolio with a dark/light theme, animated backgrounds, and a contact form that saves messages to Google Sheets via Apps Script.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Apps Script</li></ul>
+          <!-- TODO: add the repo link for this site, then uncomment
+          <div class="project-links">
+            <a href="https://github.com/Dileep-Radi/REPO-NAME" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+          </div>
+          -->
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-intro">Have an opportunity or a project in mind? Reach out.</p>
+      <ul class="contact-icons">
+        <li><a class="icon-link" href="https://www.linkedin.com/in/radi-dileep" target="_blank" rel="noopener" aria-label="LinkedIn" data-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+        <li><a class="icon-link" href="mailto:radidileep3@gmail.com" aria-label="Email" data-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+        <li><a class="icon-link" href="https://wa.me/918074356692" target="_blank" rel="noopener" aria-label="WhatsApp" data-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></li>
+        <li><a class="icon-link" href="https://github.com/Dileep-Radi" target="_blank" rel="noopener" aria-label="GitHub" data-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+      </ul>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text" name="name" autocomplete="name" maxlength="100" required />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" autocomplete="email" maxlength="150" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" maxlength="2000" required></textarea>
+
+        <!-- Honeypot: hidden from people, bots tend to fill it -->
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <button type="submit" class="btn" id="submitBtn">
+          <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> <span>Send Message</span>
+        </button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Dileep. Built with HTML, CSS &amp; JavaScript.</p>
+    <a href="#hero" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+  </footer>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>
